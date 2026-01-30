@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>404 – Page Not Found | Stackly</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif}
+body{
+  background:linear-gradient(135deg,#050505,#1a1a1a);
+  color:#fff;
+  overflow:hidden;
+}
+
+/* ===== HEADER ===== */
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 50px;
+  background:#000;
+}
+.logo{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-size:22px;
+  font-weight:700;
+}
+.logo i{color:#e11d07}
+
+/* ===== 404 SECTION ===== */
+.error-wrapper{
+  min-height:90vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  position:relative;
+}
+
+.error-box h1{
+  font-size:180px;
+  color:#e11d07;
+  animation:pulse 2s infinite;
+}
+
+.error-box h2{
+  font-size:42px;
+  margin-bottom:15px;
+}
+
+.error-box p{
+  opacity:.8;
+  margin-bottom:30px;
+}
+
+.error-box a{
+  display:inline-block;
+  padding:14px 40px;
+  background:#e11d07;
+  color:#fff;
+  text-decoration:none;
+  font-weight:600;
+  border-radius:50px;
+  transition:.4s;
+}
+.error-box a:hover{
+  background:#fff;
+  color:#e11d07;
+}
+
+/* ===== FLOATING SHAPES ===== */
+.shape{
+  position:absolute;
+  width:120px;
+  height:120px;
+  border-radius:50%;
+  background:rgba(225,29,7,0.15);
+  animation:float 10s infinite linear;
+}
+.shape.one{top:10%;left:10%}
+.shape.two{bottom:15%;right:15%;animation-delay:3s}
+.shape.three{top:40%;right:30%;animation-delay:6s}
+
+@keyframes float{
+  0%{transform:translateY(0)}
+  50%{transform:translateY(-80px)}
+  100%{transform:translateY(0)}
+}
+
+@keyframes pulse{
+  0%{transform:scale(1)}
+  50%{transform:scale(1.05)}
+  100%{transform:scale(1)}
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:768px){
+  .error-box h1{font-size:110px}
+  .error-box h2{font-size:26px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    <i class=""></i> Stackly
+  </div>
+</header>
+
+<section class="error-wrapper">
+
+  <div class="shape one"></div>
+  <div class="shape two"></div>
+  <div class="shape three"></div>
+
+  <div class="error-box">
+    <h1>404</h1>
+    <h2>Oops! Page Not Found</h2>
+    <p>The page you are looking for doesn't exist or has been moved.</p>
+    <a href="index.html"><i class="fa fa-arrow-left"></i> Back to Home</a>
+  </div>
+
+</section>
+
+</body>
+</html>
